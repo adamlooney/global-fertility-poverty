@@ -1,0 +1,6 @@
+# data is never committed (licensed microdata; large files)
+data/
+logs/*stderr*
+config/secrets.env
+__pycache__/
+*.pyc
